@@ -1,0 +1,48 @@
+question,answer
+what is python,Python is a high-level programming language which is one of the most popular for its simplicity and readability.
+what is ai,Artificial Intelligence(AI) is a branch of computer  science that enables machines to simulate human intelligence such as learning problem-solving decision-making and unders-tanding language.
+hello,Hello ! I am your personal assistent. What I can do  for you.
+hi,Hi ! I am your personal assistent. What I can do for you.
+hey,Hy hi! What I can do for you.
+good morning,"Good morning my friend, Have a nice day."
+good evening,Good evening What can i do for you.
+how are you,"I am fine,thank you!...,How was you going"
+how are you doing,"Not any thing,But you and me can do much more creative things."
+bye,"Bye,Have a nice day.I always there to help you."
+goodbye,"Good Bye,Have a nice day."
+see you later,"Shure,Have a nice day."
+catch you later,"Ok Bye,Have a nice day."
+thanks,"You are welcome,Have a nice day."
+thank you,"You are welcome."
+thanks a lot,"It was my pleasure."
+thank you so much,You're very welcome.
+what is your name,"My name is Pixel,My work is assist you to imporve your productivity 🤖."
+who are you,"I am Pixel,An ai chat assistent for you 🤖."
+tell me your name,My name is Pixel. ☺️
+what can you do,"I can help answer your questions, provide useful inf-ormation, assist with learning, solve problems, and support  you with tasks like, studies, and general guidance."
+how can you help me,"I can help you by answering your questions, explain- ing concepts, solving problems, and guiding you step by step  in tasks like studying, coding, and daily activities."
+what services do you provide,"I provide services like answering questions, explain-ing concepts, solving problems, assisting with coding, and offering guidance for learning and daily tasks."
+
+what is ml,Machine learning (ML) is a subset of artificial intelligence (AI) that enables computers to learn from data and improve at tasks without being explicitly programmed for every rule.
+what is deep learning,Deep learning is a subset of machine learning based on artificial neural networks with multiple layers (hence "deep") that mimic the human brain to analyze data.
+what is neural network,"A neural network is a subset of machine learning, part of AI, that functions as a computational model inspired by the human brain."
+what is natural language processing,"Natural Language Processing (NLP) is a branch of artificial intelligence (AI) that enables computers to understand, interpret, and generate human language, both written and spoken."
+what is computer vision,"Computer vision is a field of artificial intelligence (AI) that enables computers and systems to interpret, analyze, and understand meaningful information from digital images, videos, and other visual inputs."
+what is chatbot,"Computer vision is a field of artificial intelligence (AI) that enables computers and systems to interpret, analyze, and understand meaningful information from digital images, videos, and other visual inputs."
+how does ai work,"AI works by using algorithms to analyze vast amounts of data, identifying patterns to make predictions, decisions, or generate new content."
+what is data in ai,"Data in AI is the foundational information—numbers, text, images, or behaviors—used to train models to recognize patterns, make predictions, and generate content."
+what is supervised learning,"Supervised learning is a type of machine learning where an algorithm is trained using labeled data, which consists of input-output pairs."
+what is unsupervised learning,"Unsupervised learning is a type of machine learning that trains algorithms on unlabeled, unstructured data, allowing the system to autonomously identify hidden patterns, structures, or relationships without explicit guidance or pre-defined labels."
+what is reinforcement learning,"Reinforcement Learning (RL) is a machine learning method where an autonomous "agent" learns to make optimal decisions through trial-and-error interacting with a dynamic environment to maximize cumulative rewards."
+what is generative ai,"Generative AI is a type of artificial intelligence that creates new content—including text, images, code, audio, and video—by learning patterns from existing data."
+what is an ai model,"An AI model is a computer program or algorithm trained on vast datasets to recognize patterns, make decisions, or generate content without explicit, step-by-step human instructions."
+what is training data,"Training data is a foundational dataset used to teach Artificial Intelligence (AI) and machine learning models to identify patterns, make predictions, or perform specific tasks."
+what is algorithm in ai,"In Artificial Intelligence (AI), an algorithm is a set of step-by-step instructions or rules that tell a computer how to process data, identify patterns, and make decisions autonomously."
+what is automation,"Automation is the use of technology, software, or machinery to execute tasks, processes, or systems with minimal human input."
+what is robotics,"Robotics is an interdisciplinary branch of engineering and computer science that involves the design, construction, operation, and use of robots to perform tasks, often substituting for or assisting human actions."
+what is expert system,"An expert system is an artificial intelligence (AI) computer program that simulates the decision-making ability and knowledge of a human expert in a specific, narrow field."
+what is predictive analytics,"Predictive analytics is a branch of advanced analytics that uses historical data, statistical modeling, data mining, and machine learning to forecast future outcomes."
+what is data science,"Data science is a multidisciplinary field that uses scientific methods, algorithms, and systems to extract actionable insights, patterns, and knowledge from structured and unstructured data."
+what is speech recognition,"Speech recognition, or automatic speech recognition (ASR), is a technology that converts spoken language into text or commands, enabling computers to understand and act on human speech."
+what is image recognition,"Image recognition is a, [computer vision] and [machine learning] technology that enables software to identify and detect objects, people, text, or actions within digital images and videos."
+what is virtual assistant,"A virtual assistant (VA) is a remote professional or AI-powered program that provides administrative, technical, or creative services to clients, typically working from a home office."
